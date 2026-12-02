@@ -1080,7 +1080,7 @@ export const vi: LocaleTranslation = {
     laundryTips: [
       "<strong>Phương thức thanh toán:</strong> Chỉ thanh toán bằng hình thức không tiếp xúc / contactless (thẻ ngân hàng contactless hoặc smartphone qua Apple Pay / Google Pay). Không nhận tiền mặt hay tiền xu.",
       "<strong>Nước giặt (Lessive):</strong> Nước giặt đã được tự động tích hợp sẵn trong máy giặt. Bạn không cần tự mang theo!",
-      "<strong>Máy sấy miễn phí (Sèche-linge):</strong> Máy sấy quần áo tại các phòng giặt là hoàn toàn miễn phí."
+      "<strong>Máy sấy (Sèche-linge):</strong> Máy sấy quần áo tại các phòng giặt có giá <strong>1 €</strong> mỗi lượt, thanh toán giống như máy giặt."
     ],
 
     garbageEyebrow: "Bước 3: Quản lý Rác thải",

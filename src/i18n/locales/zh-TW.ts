@@ -1080,7 +1080,7 @@ export const zhTW: LocaleTranslation = {
     laundryTips: [
       "<strong>支付方式：</strong> 僅支援無接觸支付（感應式銀行卡或手機 Apple Pay / Google Pay）。不接受現金或硬幣。",
       "<strong>洗衣精（Lessive）：</strong> 洗衣機內已自動包含洗衣精，無需自己攜帶！",
-      "<strong>免費烘乾機（Sèche-linge）：</strong> 洗衣房內的烘乾機完全免費使用。"
+      "<strong>烘乾機（Sèche-linge）：</strong> 洗衣房內的烘乾機每次收費 <strong>1 €</strong>，支付方式與洗衣機相同。"
     ],
 
     garbageEyebrow: "步驟 3：垃圾管理",

@@ -1079,7 +1079,7 @@ export const de: LocaleTranslation = {
     laundryTips: [
       "<strong>Zahlungsmethode:</strong> Die Zahlung erfolgt ausschließlich über kontaktloses Bezahlen (kontaktlose Bankkarte oder Smartphone mit Apple Pay / Google Pay). Bargeld und Münzen werden nicht akzeptiert.",
       "<strong>Waschmittel (Lessiv):</strong> Waschmittel ist automatisch in den Waschmaschinen enthalten. Sie müssen keine eigenen mitbringen!",
-      "<strong>Kostenlose Trockner (Sèche-linge):</strong> Die Nutzung der Wäschetrockner in den Waschräumen ist völlig kostenlos."
+      "<strong>Trockner (Sèche-linge):</strong> Die Wäschetrockner in den Waschräumen kosten <strong>1 €</strong> pro Durchgang und werden wie die Waschmaschinen bezahlt."
     ],
 
     garbageEyebrow: "Schritt 3: Abfallmanagement",

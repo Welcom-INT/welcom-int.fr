@@ -1080,7 +1080,7 @@ export const en = {
     laundryTips: [
       "<strong>Payment Method:</strong> Payment is strictly via contactless payment (contactless bank card or smartphone with Apple Pay / Google Pay). Cash and coins are not accepted.",
       "<strong>Detergent (Lessive):</strong> Detergent is automatically included in the washing machines. There is no need to bring your own!",
-      "<strong>Free Dryers (Sèche-linge):</strong> Tumble dryers in the laundry rooms are completely free to use."
+      "<strong>Dryers (Sèche-linge):</strong> Tumble dryers in the laundry rooms cost <strong>1 €</strong> per cycle, paid the same way as the washing machines."
     ],
 
     garbageEyebrow: "Step 3: Waste Management",

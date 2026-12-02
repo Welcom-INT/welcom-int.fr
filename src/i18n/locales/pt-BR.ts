@@ -1079,7 +1079,7 @@ export const ptBR: LocaleTranslation = {
     laundryTips: [
       "<strong>Forma de pagamento:</strong> Pagamento exclusivamente por aproximação / sem contato (cartão bancário contactless ou smartphone via Apple Pay / Google Pay). Dinheiro ou moedas não são aceitos.",
       "<strong>Detergente (Lessive):</strong> O sabão já está incluído automaticamente nas máquinas de lavar. Não é necessário levar o seu!",
-      "<strong>Secadoras gratuitas (Sèche-linge):</strong> O uso das secadoras nas lavanderias é totalmente gratuito."
+      "<strong>Secadoras (Sèche-linge):</strong> As secadoras das lavanderias custam <strong>1 €</strong> por ciclo, pagas da mesma forma que as máquinas de lavar."
     ],
 
     garbageEyebrow: "Passo 3: Gestão de Resíduos",

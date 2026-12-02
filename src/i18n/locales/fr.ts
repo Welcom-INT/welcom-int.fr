@@ -1079,7 +1079,7 @@ export const fr: LocaleTranslation = {
     laundryTips: [
       "<strong>Moyen de paiement :</strong> Paiement uniquement par sans contact (carte bancaire sans contact ou smartphone via Apple Pay / Google Pay). Les pièces et espèces ne sont pas acceptées.",
       "<strong>Lessive :</strong> La lessive est directement incluse dans les machines à laver. Inutile d'apporter la vôtre !",
-      "<strong>Sèche-linge gratuits :</strong> Les sèche-linge dans les laveries sont entièrement gratuits."
+      "<strong>Sèche-linge :</strong> Les sèche-linge dans les laveries coûtent <strong>1 €</strong> par cycle, payés de la même façon que les lave-linges."
     ],
 
     garbageEyebrow: "Étape 3 : Gestion des Déchets",
